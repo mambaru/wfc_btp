@@ -17,7 +17,7 @@ typedef std::vector< name_value_t > selected_names_t;
 
   
 typedef std::mutex mutex_type;
-constexpr key_id_t bad_key = static_cast<key_id_t>(-1);
+inline constexpr key_id_t bad_key = static_cast<key_id_t>(-1);
 
 enum class sort_by
 {
